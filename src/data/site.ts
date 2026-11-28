@@ -1,3 +1,11 @@
+export const brand = {
+  logo: "/brand/origen-andino-logo.svg",
+  shortName: "Origen Andino",
+  shortDescriptor: "Café de Colombia",
+  fullName: "Origen Andino Café",
+  fullDescriptor: "Café de especialidad colombiano",
+} as const;
+
 export const navLinks = [
   { label: "Inicio", href: "#inicio" },
   { label: "Cafés", href: "#cafes" },

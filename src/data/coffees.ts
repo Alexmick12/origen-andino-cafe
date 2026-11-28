@@ -16,6 +16,10 @@ export const coffees: CoffeeProduct[] = [
   {
     id: "geisha-jardin",
     name: "Geisha",
+    image: {
+      src: "/coffees/geisha-jardin.svg",
+      alt: "Ilustración floral del café Geisha de Jardín con jazmín y durazno",
+    },
     origin: "Jardín, Antioquia",
     department: "Antioquia",
     altitude: 1950,
@@ -32,6 +36,10 @@ export const coffees: CoffeeProduct[] = [
   {
     id: "pink-bourbon-palestina",
     name: "Pink Bourbon",
+    image: {
+      src: "/coffees/pink-bourbon-palestina.svg",
+      alt: "Ilustración del café Pink Bourbon de Palestina con toronja rosada y miel",
+    },
     origin: "Palestina, Huila",
     department: "Huila",
     altitude: 1850,
@@ -48,6 +56,10 @@ export const coffees: CoffeeProduct[] = [
   {
     id: "caturra-salento",
     name: "Caturra",
+    image: {
+      src: "/coffees/caturra-salento.svg",
+      alt: "Ilustración del café Caturra de Salento con chocolate oscuro y caramelo",
+    },
     origin: "Salento, Quindío",
     department: "Quindío",
     altitude: 1780,
@@ -69,6 +81,10 @@ export const coffees: CoffeeProduct[] = [
   {
     id: "tabi-fredonia",
     name: "Tabi",
+    image: {
+      src: "/coffees/tabi-fredonia.svg",
+      alt: "Ilustración del café Tabi de Fredonia con frutos rojos y limoncillo",
+    },
     origin: "Fredonia, Antioquia",
     department: "Antioquia",
     altitude: 1800,

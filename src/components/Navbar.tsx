@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Coffee, Menu, ShoppingBag, X } from "lucide-react";
+import { Menu, ShoppingBag, X } from "lucide-react";
+import BrandLogo from "@/components/BrandLogo";
 import { useOrder } from "@/context/OrderContext";
 import { navLinks } from "@/data/site";
 
@@ -19,20 +20,10 @@ export default function Navbar() {
       >
         <a
           href="#inicio"
-          className="flex min-w-0 items-center gap-2 rounded-lg"
+          className="flex min-w-0 items-center rounded-lg"
           onClick={() => setOpen(false)}
         >
-          <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-cafe text-crema">
-            <Coffee size={19} aria-hidden="true" />
-          </span>
-          <span className="min-w-0">
-            <span className="block truncate text-sm font-semibold leading-tight sm:text-base">
-              Origen Andino
-            </span>
-            <span className="block truncate text-[10px] font-medium uppercase tracking-[0.22em] text-verde">
-              Café de Colombia
-            </span>
-          </span>
+          <BrandLogo compact />
         </a>
 
         <div className="hidden items-center gap-7 md:flex">

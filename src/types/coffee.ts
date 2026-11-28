@@ -14,9 +14,15 @@ export type GrindFilter = "Todos" | GrindType;
 
 export type RequestType = "Pedido Directo" | "Consulta / Mayorista";
 
+export interface CoffeeImage {
+  src: string;
+  alt: string;
+}
+
 export interface CoffeeProduct {
   id: string;
   name: string;
+  image: CoffeeImage;
   origin: string;
   department: string;
   altitude: number;
