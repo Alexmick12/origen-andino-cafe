@@ -6,42 +6,49 @@
     </linearGradient>
   </defs>
   <rect width="800" height="400" fill="url(#fondo)"/>
-  <circle cx="650" cy="80" r="114" fill="#E7EDDC" opacity="0.8"/>
-  <path d="M0 330 126 222 214 298 334 194 454 300 572 232 800 338V400H0Z" fill="#BCC9AC" opacity="0.55"/>
-  <path d="M0 360 154 270 278 340 422 248 560 348 706 286 800 346V400H0Z" fill="#2E5A44" opacity="0.24"/>
-  <path d="M30 370C112 312 152 236 220 178" fill="none" stroke="#3E2723" stroke-width="6" stroke-linecap="round" opacity="0.3"/>
-  <ellipse cx="112" cy="284" rx="16" ry="25" transform="rotate(-36 112 284)" fill="#C86D51" opacity="0.82"/>
-  <ellipse cx="172" cy="226" rx="14" ry="22" transform="rotate(-36 172 226)" fill="#A64E36" opacity="0.82"/>
-  <path d="M146 260c-18-22-10-42 12-48 18 20 10 40-12 48Z" fill="#2E5A44" opacity="0.75"/>
-  <g transform="translate(500 162)">
+  <circle cx="660" cy="70" r="105" fill="#E7EDDC" opacity="0.85"/>
+  <path d="M0 344 130 240 220 310 340 210 460 312 580 246 800 348V400H0Z" fill="#BCC9AC" opacity="0.45"/>
+  <ellipse cx="408" cy="326" rx="126" ry="16" fill="#3E2723" opacity="0.14"/>
+  <g transform="translate(318 52)">
+    <path d="M42 42h156l18 260H24Z" fill="#C8A77E"/>
+    <path d="M42 42h156l-6 30H48Z" fill="#B18D64"/>
+    <path d="M24 302h192l-6 14H30Z" fill="#A98158"/>
+    <rect x="40" y="112" width="160" height="132" rx="10" fill="#2E5A44"/>
+    <text x="120" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#FAF6F0">TABI</text>
+    <text x="120" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF6F0">FREDONIA · ANTIOQUIA</text>
+    <text x="120" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#FAF6F0" opacity="0.9">TOSTIÓN MEDIA</text>
+    <ellipse cx="120" cy="88" rx="13" ry="19" fill="#3E2723" opacity="0.65"/>
+    <path d="M120 73c-7 10-7 20 0 30" fill="none" stroke="#FAF6F0" stroke-width="2"/>
+  </g>
+  <g transform="translate(640 148)">
     <g fill="#B84A44">
-      <circle cx="-40" cy="-8" r="34"/>
-      <circle cx="0" cy="-38" r="34"/>
-      <circle cx="40" cy="-8" r="34"/>
-      <circle cx="0" cy="30" r="34"/>
+      <circle cx="-34" cy="-6" r="29"/>
+      <circle cx="0" cy="-32" r="29"/>
+      <circle cx="34" cy="-6" r="29"/>
+      <circle cx="0" cy="26" r="29"/>
     </g>
-    <g fill="#E58B77" opacity="0.65">
-      <circle cx="-48" cy="-18" r="9"/>
-      <circle cx="-8" cy="-48" r="9"/>
-      <circle cx="32" cy="-18" r="9"/>
-      <circle cx="-8" cy="20" r="9"/>
+    <g fill="#E58B77" opacity="0.6">
+      <circle cx="-40" cy="-15" r="7"/>
+      <circle cx="-6" cy="-41" r="7"/>
+      <circle cx="28" cy="-15" r="7"/>
+      <circle cx="-6" cy="17" r="7"/>
     </g>
-    <path d="M-6-70c14-20 34-22 48-10-10 20-30 24-48 10Z" fill="#2E5A44" opacity="0.8"/>
+    <path d="M-4-62c12-18 30-20 42-9-9 18-27 21-42 9Z" fill="#2E5A44"/>
   </g>
-  <g transform="translate(668 270) rotate(-12)">
-    <circle r="48" fill="#A8C06A"/>
-    <circle r="38" fill="#E6EEC6"/>
-    <g stroke="#A8C06A" stroke-width="5" stroke-linecap="round">
-      <path d="M0 0V-35"/>
-      <path d="M0 0V-35" transform="rotate(60)"/>
-      <path d="M0 0V-35" transform="rotate(120)"/>
-      <path d="M0 0V-35" transform="rotate(180)"/>
-      <path d="M0 0V-35" transform="rotate(240)"/>
-      <path d="M0 0V-35" transform="rotate(300)"/>
+  <g transform="translate(668 278) rotate(-12)">
+    <circle r="40" fill="#A8C06A"/>
+    <circle r="31" fill="#E6EEC6"/>
+    <g stroke="#A8C06A" stroke-width="4" stroke-linecap="round">
+      <path d="M0 0V-28"/>
+      <path d="M0 0V-28" transform="rotate(60)"/>
+      <path d="M0 0V-28" transform="rotate(120)"/>
+      <path d="M0 0V-28" transform="rotate(180)"/>
+      <path d="M0 0V-28" transform="rotate(240)"/>
+      <path d="M0 0V-28" transform="rotate(300)"/>
     </g>
   </g>
-  <g transform="translate(418 288) rotate(28)">
-    <ellipse rx="20" ry="34" fill="#7A4E3A"/>
-    <path d="M-8-26c6 16 6 34 0 52M8-26c-6 16-6 34 0 52" fill="none" stroke="#C89B7C" stroke-width="3" opacity="0.65"/>
+  <g fill="#3E2723" opacity="0.7">
+    <ellipse cx="220" cy="300" rx="11" ry="16" transform="rotate(-30 220 300)"/>
+    <ellipse cx="250" cy="278" rx="10" ry="15" transform="rotate(-30 250 278)"/>
   </g>
 </svg>

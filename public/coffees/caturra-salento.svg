@@ -6,26 +6,30 @@
     </linearGradient>
   </defs>
   <rect width="800" height="400" fill="url(#fondo)"/>
-  <circle cx="650" cy="80" r="114" fill="#E7D7C1" opacity="0.78"/>
-  <path d="M0 330 126 222 214 298 334 194 454 300 572 232 800 338V400H0Z" fill="#BFA788" opacity="0.5"/>
-  <path d="M0 360 154 270 278 340 422 248 560 348 706 286 800 346V400H0Z" fill="#2E5A44" opacity="0.2"/>
-  <path d="M30 370C112 312 152 236 220 178" fill="none" stroke="#3E2723" stroke-width="6" stroke-linecap="round" opacity="0.32"/>
-  <ellipse cx="112" cy="284" rx="16" ry="25" transform="rotate(-36 112 284)" fill="#C86D51" opacity="0.85"/>
-  <ellipse cx="172" cy="226" rx="14" ry="22" transform="rotate(-36 172 226)" fill="#A64E36" opacity="0.85"/>
-  <path d="M146 260c-18-22-10-42 12-48 18 20 10 40-12 48Z" fill="#2E5A44" opacity="0.75"/>
-  <g transform="translate(498 164) rotate(-6)">
-    <rect x="-78" y="-52" width="156" height="104" rx="12" fill="#5B3A2E"/>
-    <g stroke="#8A5C43" stroke-width="5" opacity="0.75">
-      <path d="M-26-52v104M26-52v104M-78-17h156M-78 17h156"/>
+  <circle cx="660" cy="70" r="105" fill="#E7D7C1" opacity="0.85"/>
+  <path d="M0 344 130 240 220 310 340 210 460 312 580 246 800 348V400H0Z" fill="#BFA788" opacity="0.42"/>
+  <ellipse cx="408" cy="326" rx="126" ry="16" fill="#3E2723" opacity="0.14"/>
+  <g transform="translate(318 52)">
+    <path d="M42 42h156l18 260H24Z" fill="#C8A77E"/>
+    <path d="M42 42h156l-6 30H48Z" fill="#B18D64"/>
+    <path d="M24 302h192l-6 14H30Z" fill="#A98158"/>
+    <rect x="40" y="112" width="160" height="132" rx="10" fill="#A64E36"/>
+    <text x="120" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#FAF6F0">CATURRA</text>
+    <text x="120" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF6F0">SALENTO · QUINDÍO</text>
+    <text x="120" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#FAF6F0" opacity="0.9">TOSTIÓN MEDIA-ALTA</text>
+    <ellipse cx="120" cy="88" rx="13" ry="19" fill="#3E2723" opacity="0.65"/>
+    <path d="M120 73c-7 10-7 20 0 30" fill="none" stroke="#FAF6F0" stroke-width="2"/>
+  </g>
+  <g transform="translate(640 158) rotate(-6)">
+    <rect x="-66" y="-44" width="132" height="88" rx="10" fill="#5B3A2E"/>
+    <g stroke="#8A5C43" stroke-width="4" opacity="0.75">
+      <path d="M-22-44v88M22-44v88M-66-15h132M-66 15h132"/>
     </g>
-    <rect x="-78" y="-52" width="156" height="104" rx="12" fill="none" stroke="#3E2723" stroke-width="3" opacity="0.45"/>
   </g>
-  <g transform="translate(662 268)">
-    <path d="M-6-58c22 10 38 28 38 48 0 22-17 38-38 38s-38-16-38-38c0-20 16-38 38-48Z" fill="#C89B4A" opacity="0.86"/>
-    <path d="M-20-30c14 8 24 18 28 30" fill="none" stroke="#F3DFB7" stroke-width="6" stroke-linecap="round" opacity="0.75"/>
-  </g>
-  <g fill="#7A4E3A" opacity="0.8">
-    <ellipse cx="430" cy="292" rx="18" ry="27" transform="rotate(28 430 292)"/>
-    <path d="M430 280c-12 6-12 18 0 24" fill="none" stroke="#D6C3AA" stroke-width="3"/>
+  <path d="M634 254c22 10 36 26 36 45 0 19-16 34-36 34s-36-15-36-34c0-19 14-35 36-45Z" fill="#C89B4A" opacity="0.88"/>
+  <path d="M622 274c12 7 21 16 25 27" fill="none" stroke="#F3DFB7" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#3E2723" opacity="0.7">
+    <ellipse cx="220" cy="300" rx="11" ry="16" transform="rotate(-30 220 300)"/>
+    <ellipse cx="250" cy="278" rx="10" ry="15" transform="rotate(-30 250 278)"/>
   </g>
 </svg>

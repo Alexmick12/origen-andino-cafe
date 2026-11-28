@@ -6,39 +6,38 @@
     </linearGradient>
   </defs>
   <rect width="800" height="400" fill="url(#fondo)"/>
-  <circle cx="640" cy="82" r="116" fill="#F3DCD2" opacity="0.8"/>
-  <path d="M0 332 130 224 218 300 338 198 458 302 574 236 800 342V400H0Z" fill="#D9B6A6" opacity="0.5"/>
-  <path d="M0 362 158 272 282 342 424 252 562 352 704 288 800 348V400H0Z" fill="#2E5A44" opacity="0.2"/>
-  <path d="M30 370C112 312 152 236 220 178" fill="none" stroke="#3E2723" stroke-width="6" stroke-linecap="round" opacity="0.3"/>
-  <ellipse cx="112" cy="284" rx="16" ry="25" transform="rotate(-36 112 284)" fill="#C86D51" opacity="0.85"/>
-  <ellipse cx="172" cy="226" rx="14" ry="22" transform="rotate(-36 172 226)" fill="#A64E36" opacity="0.85"/>
-  <path d="M146 260c-18-22-10-42 12-48 18 20 10 40-12 48Z" fill="#2E5A44" opacity="0.75"/>
-  <g transform="translate(505 162)">
-    <circle r="74" fill="#D97C74"/>
-    <circle r="59" fill="#F8CBC0"/>
-    <g stroke="#D97C74" stroke-width="6" stroke-linecap="round">
-      <path d="M0 0V-56"/>
-      <path d="M0 0V-56" transform="rotate(45)"/>
-      <path d="M0 0V-56" transform="rotate(90)"/>
-      <path d="M0 0V-56" transform="rotate(135)"/>
-      <path d="M0 0V-56" transform="rotate(180)"/>
-      <path d="M0 0V-56" transform="rotate(225)"/>
-      <path d="M0 0V-56" transform="rotate(270)"/>
-      <path d="M0 0V-56" transform="rotate(315)"/>
-    </g>
-    <circle r="9" fill="#F8CBC0"/>
+  <circle cx="660" cy="70" r="105" fill="#F3DCD2" opacity="0.85"/>
+  <path d="M0 344 130 240 220 310 340 210 460 312 580 246 800 348V400H0Z" fill="#D9B6A6" opacity="0.42"/>
+  <ellipse cx="408" cy="326" rx="126" ry="16" fill="#3E2723" opacity="0.14"/>
+  <g transform="translate(318 52)">
+    <path d="M42 42h156l18 260H24Z" fill="#C8A77E"/>
+    <path d="M42 42h156l-6 30H48Z" fill="#B18D64"/>
+    <path d="M24 302h192l-6 14H30Z" fill="#A98158"/>
+    <rect x="40" y="112" width="160" height="132" rx="10" fill="#E0A29B"/>
+    <text x="120" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#3E2723">PINK BOURBON</text>
+    <text x="120" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#3E2723">PALESTINA · HUILA</text>
+    <text x="120" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#3E2723" opacity="0.8">TOSTIÓN MEDIA</text>
+    <ellipse cx="120" cy="88" rx="13" ry="19" fill="#3E2723" opacity="0.65"/>
+    <path d="M120 73c-7 10-7 20 0 30" fill="none" stroke="#FAF6F0" stroke-width="2"/>
   </g>
-  <g transform="translate(663 272) rotate(-14)">
-    <circle r="44" fill="#E38B84"/>
-    <circle r="35" fill="#F8CBC0"/>
-    <g stroke="#E38B84" stroke-width="4" stroke-linecap="round">
-      <path d="M0 0V-32"/>
-      <path d="M0 0V-32" transform="rotate(60)"/>
-      <path d="M0 0V-32" transform="rotate(120)"/>
-      <path d="M0 0V-32" transform="rotate(180)"/>
-      <path d="M0 0V-32" transform="rotate(240)"/>
-      <path d="M0 0V-32" transform="rotate(300)"/>
+  <g transform="translate(640 150)">
+    <circle r="64" fill="#D97C74"/>
+    <circle r="50" fill="#F8CBC0"/>
+    <g stroke="#D97C74" stroke-width="5" stroke-linecap="round">
+      <path d="M0 0V-47"/>
+      <path d="M0 0V-47" transform="rotate(45)"/>
+      <path d="M0 0V-47" transform="rotate(90)"/>
+      <path d="M0 0V-47" transform="rotate(135)"/>
+      <path d="M0 0V-47" transform="rotate(180)"/>
+      <path d="M0 0V-47" transform="rotate(225)"/>
+      <path d="M0 0V-47" transform="rotate(270)"/>
+      <path d="M0 0V-47" transform="rotate(315)"/>
     </g>
   </g>
-  <path d="M410 96c8 16 14 26 14 36a14 14 0 0 1-28 0c0-10 6-20 14-36Z" fill="#C89B4A" opacity="0.8"/>
+  <path d="M674 262c10 18 17 30 17 41a17 17 0 0 1-34 0c0-11 7-23 17-41Z" fill="#C89B4A" opacity="0.85"/>
+  <path d="M668 278c3 8 6 13 6 19" fill="none" stroke="#F3DFB7" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#3E2723" opacity="0.7">
+    <ellipse cx="220" cy="300" rx="11" ry="16" transform="rotate(-30 220 300)"/>
+    <ellipse cx="250" cy="278" rx="10" ry="15" transform="rotate(-30 250 278)"/>
+  </g>
 </svg>

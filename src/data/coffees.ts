@@ -18,7 +18,7 @@ export const coffees: CoffeeProduct[] = [
     name: "Geisha",
     image: {
       src: "/coffees/geisha-jardin.svg",
-      alt: "Ilustración floral del café Geisha de Jardín con jazmín y durazno",
+      alt: "Bolsa de café Geisha de Jardín, Antioquia, con jazmín y durazno",
     },
     origin: "Jardín, Antioquia",
     department: "Antioquia",
@@ -38,7 +38,7 @@ export const coffees: CoffeeProduct[] = [
     name: "Pink Bourbon",
     image: {
       src: "/coffees/pink-bourbon-palestina.svg",
-      alt: "Ilustración del café Pink Bourbon de Palestina con toronja rosada y miel",
+      alt: "Bolsa de café Pink Bourbon de Palestina, Huila, con toronja rosada y miel",
     },
     origin: "Palestina, Huila",
     department: "Huila",
@@ -58,7 +58,7 @@ export const coffees: CoffeeProduct[] = [
     name: "Caturra",
     image: {
       src: "/coffees/caturra-salento.svg",
-      alt: "Ilustración del café Caturra de Salento con chocolate oscuro y caramelo",
+      alt: "Bolsa de café Caturra de Salento, Quindío, con chocolate y caramelo",
     },
     origin: "Salento, Quindío",
     department: "Quindío",
@@ -83,7 +83,7 @@ export const coffees: CoffeeProduct[] = [
     name: "Tabi",
     image: {
       src: "/coffees/tabi-fredonia.svg",
-      alt: "Ilustración del café Tabi de Fredonia con frutos rojos y limoncillo",
+      alt: "Bolsa de café Tabi de Fredonia, Antioquia, con frutos rojos y limón",
     },
     origin: "Fredonia, Antioquia",
     department: "Antioquia",

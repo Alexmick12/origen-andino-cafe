@@ -6,27 +6,39 @@
     </linearGradient>
   </defs>
   <rect width="800" height="400" fill="url(#fondo)"/>
-  <circle cx="655" cy="78" r="118" fill="#F4E6D1" opacity="0.75"/>
-  <path d="M0 330 120 220 210 300 330 190 450 300 570 230 800 340V400H0Z" fill="#CDB592" opacity="0.55"/>
-  <path d="M0 360 150 270 270 340 420 250 560 350 700 285 800 345V400H0Z" fill="#2E5A44" opacity="0.22"/>
-  <path d="M35 370C115 310 155 235 225 175" fill="none" stroke="#3E2723" stroke-width="6" stroke-linecap="round" opacity="0.32"/>
-  <ellipse cx="118" cy="282" rx="16" ry="26" transform="rotate(-36 118 282)" fill="#C86D51" opacity="0.85"/>
-  <ellipse cx="178" cy="224" rx="14" ry="23" transform="rotate(-36 178 224)" fill="#A64E36" opacity="0.85"/>
-  <path d="M150 258c-18-22-10-42 12-48 18 20 10 40-12 48Z" fill="#2E5A44" opacity="0.8"/>
-  <g transform="translate(505 158)">
-    <g fill="#FFFDF8">
-      <ellipse cx="0" cy="-44" rx="24" ry="44"/>
-      <ellipse cx="0" cy="-44" rx="24" ry="44" transform="rotate(72)"/>
-      <ellipse cx="0" cy="-44" rx="24" ry="44" transform="rotate(144)"/>
-      <ellipse cx="0" cy="-44" rx="24" ry="44" transform="rotate(216)"/>
-      <ellipse cx="0" cy="-44" rx="24" ry="44" transform="rotate(288)"/>
-    </g>
-    <circle r="21" fill="#E8C79A"/>
-    <circle r="9" fill="#C86D51"/>
+  <circle cx="660" cy="70" r="105" fill="#F4E6D1" opacity="0.8"/>
+  <path d="M0 344 130 240 220 310 340 210 460 312 580 246 800 348V400H0Z" fill="#CDB592" opacity="0.45"/>
+  <ellipse cx="408" cy="326" rx="126" ry="16" fill="#3E2723" opacity="0.14"/>
+  <g transform="translate(318 52)">
+    <path d="M42 42h156l18 260H24Z" fill="#C8A77E"/>
+    <path d="M42 42h156l-6 30H48Z" fill="#B18D64"/>
+    <path d="M24 302h192l-6 14H30Z" fill="#A98158"/>
+    <rect x="40" y="112" width="160" height="132" rx="10" fill="#D9A7A0"/>
+    <text x="120" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#3E2723">GEISHA</text>
+    <text x="120" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#3E2723">JARDÍN · ANTIOQUIA</text>
+    <path d="M120 207h-48" stroke="#3E2723" stroke-width="2" opacity="0.5"/>
+    <path d="M120 235c0 0 0 0 0 0" stroke="#3E2723" stroke-width="1"/>
+    <text x="120" y="239" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#3E2723" opacity="0.8">TOSTIÓN MEDIA</text>
+    <ellipse cx="120" cy="88" rx="13" ry="19" fill="#3E2723" opacity="0.65"/>
+    <path d="M120 73c-7 10-7 20 0 30" fill="none" stroke="#FAF6F0" stroke-width="2"/>
   </g>
-  <g transform="translate(655 268)">
-    <circle r="52" fill="#EAA98D"/>
-    <path d="M-4-52c22 4 36 18 38 40-18 10-36 4-46-12" fill="#2E5A44" opacity="0.75"/>
-    <path d="M0-52c-2 18 2 32 12 44" fill="none" stroke="#8F402D" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <g transform="translate(640 145)">
+    <g fill="#FFFDF8">
+      <ellipse cx="0" cy="-38" rx="20" ry="38"/>
+      <ellipse cx="0" cy="-38" rx="20" ry="38" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-38" rx="20" ry="38" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-38" rx="20" ry="38" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-38" rx="20" ry="38" transform="rotate(288)"/>
+    </g>
+    <circle r="17" fill="#E8C79A"/>
+    <circle r="7" fill="#C86D51"/>
+  </g>
+  <g transform="translate(666 270)">
+    <circle r="44" fill="#EAA98D"/>
+    <path d="M-4-44c18 4 30 15 32 34-15 8-30 3-38-10" fill="#2E5A44" opacity="0.75"/>
+  </g>
+  <g fill="#3E2723" opacity="0.7">
+    <ellipse cx="220" cy="300" rx="11" ry="16" transform="rotate(-30 220 300)"/>
+    <ellipse cx="250" cy="278" rx="10" ry="15" transform="rotate(-30 250 278)"/>
   </g>
 </svg>
