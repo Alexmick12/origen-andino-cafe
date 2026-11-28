@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crema: #faf6f0;
+  --color-cafe: #3e2723;
+  --color-verde: #2e5a44;
+  --color-terracota: #c86d51;
+  --color-terracota-dark: #a64e36;
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: var(--color-crema);
+    color: var(--color-cafe);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--color-terracota);
+    color: var(--color-crema);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-terracota);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .container-andino {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1rem;
+  }
+
+  @media (min-width: 640px) {
+    .container-andino {
+      padding-inline: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container-andino {
+      padding-inline: 2rem;
+    }
+  }
+}
